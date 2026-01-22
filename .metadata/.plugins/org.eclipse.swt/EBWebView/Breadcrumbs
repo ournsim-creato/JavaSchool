@@ -1,0 +1,181 @@
+2:03:22 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+2:03:22 Widget Closed: BrowserWidget
+2:03:22 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+2:03:22 Microsoft.Shutdown.OnWindowClosing
+2:03:22 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+2:03:22 Microsoft.Browser_Removed
+2:07:46 Microsoft.NewBrowser_Popup
+2:07:46 Microsoft.BrowserList.AddBrowser
+2:07:46 Browser13 Insert active Tab13 at 0
+2:07:46 Tab13 StartNav155 #auto_toplevel
+2:07:46 Tab13 StartNav156 #typed
+2:07:46 Tab13 StartNav157 #typed
+2:07:46 Tab13 FinishNav155
+2:07:46 Tab13 PageLoad
+2:07:46 Tab13 FinishNav156
+2:07:46 Tab13 PageLoad
+2:07:46 Tab13 FinishNav157
+2:07:46 Tab13 PageLoad
+2:07:48 Tab13 StartNav158 #typed
+2:07:48 Tab13 FinishNav158
+2:07:48 Tab13 PageLoad
+2:07:51 Tab13 StartNav159 #typed
+2:07:51 Tab13 FinishNav159
+2:07:51 Tab13 PageLoad
+2:09:07 Tab11 StartNav160 #typed
+2:09:07 Tab11 FinishNav160
+2:09:07 Tab11 PageLoad
+2:09:07 Tab11 StartNav161 #typed
+2:09:07 Tab11 FinishNav161
+2:09:07 Tab11 PageLoad
+2:09:12 Tab9 StartNav162 #typed
+2:09:12 Tab9 FinishNav162
+2:09:12 Tab9 PageLoad
+2:09:14 Tab9 StartNav163 #typed
+2:09:14 Tab9 FinishNav163
+2:09:14 Tab9 PageLoad
+2:09:15 Tab9 StartNav164 #typed
+2:09:15 Tab9 FinishNav164
+2:09:15 Tab9 PageLoad
+2:09:16 Tab9 StartNav165 #typed
+2:09:17 Tab9 FinishNav165
+2:09:17 Tab9 PageLoad
+2:09:19 Tab9 StartNav166 #typed
+2:09:19 Tab9 FinishNav166
+2:09:19 Tab9 PageLoad
+2:09:27 Tab13 StartNav167 #typed
+2:09:27 Tab13 FinishNav167
+2:09:27 Tab13 PageLoad
+2:10:18 Tab13 StartNav168 #typed
+2:10:18 Tab13 FinishNav168
+2:10:18 Tab13 PageLoad
+2:10:23 Tab13 StartNav169 #typed
+2:10:23 Tab13 FinishNav169
+2:10:23 Tab13 PageLoad
+2:10:25 Tab13 StartNav170 #typed
+2:10:25 Tab13 FinishNav170
+2:10:25 Tab13 PageLoad
+2:11:07 Tab13 StartNav171 #typed
+2:11:07 Tab13 FinishNav171
+2:11:07 Tab13 PageLoad
+2:11:15 Tab9 StartNav172 #typed
+2:11:15 Tab9 FinishNav172
+2:11:15 Tab9 PageLoad
+2:11:36 Tab9 StartNav173 #typed
+2:11:36 Tab9 FinishNav173
+2:11:36 Tab9 PageLoad
+2:11:40 Tab9 StartNav174 #typed
+2:11:40 Tab9 FinishNav174
+2:11:40 Tab9 PageLoad
+2:11:40 Tab9 StartNav175 #typed
+2:11:40 Tab9 FinishNav175
+2:11:40 Tab9 PageLoad
+2:11:46 Tab9 StartNav176 #typed
+2:11:46 Tab9 FinishNav176
+2:11:46 Tab9 PageLoad
+2:11:47 Tab9 StartNav177 #typed
+2:11:47 Tab9 FinishNav177
+2:11:47 Tab9 PageLoad
+2:11:48 Tab9 StartNav178 #typed
+2:11:48 Tab9 FinishNav178
+2:11:48 Tab9 PageLoad
+2:11:49 Tab9 StartNav179 #typed
+2:11:49 Tab9 FinishNav179
+2:11:49 Tab9 PageLoad
+2:11:54 Tab9 StartNav180 #typed
+2:11:54 Tab9 FinishNav180
+2:11:54 Tab9 PageLoad
+2:12:00 Tab9 StartNav181 #typed
+2:12:00 Tab9 FinishNav181
+2:12:00 Tab9 PageLoad
+2:12:11 Tab9 StartNav182 #typed
+2:12:11 Tab9 FinishNav182
+2:12:11 Tab9 PageLoad
+2:12:52 Tab9 StartNav183 #typed
+2:12:52 Tab9 FinishNav183
+2:12:52 Tab9 PageLoad
+2:12:55 Tab9 StartNav184 #typed
+2:12:55 Tab9 FinishNav184
+2:12:55 Tab9 PageLoad
+2:12:57 Tab9 StartNav185 #typed
+2:12:57 Tab9 FinishNav185
+2:12:57 Tab9 PageLoad
+2:13:01 Tab9 StartNav186 #typed
+2:13:01 Tab9 FinishNav186
+2:13:01 Tab9 PageLoad
+2:13:22 Tab9 StartNav187 #typed
+2:13:22 Tab9 FinishNav187
+2:13:22 Tab9 PageLoad
+2:13:39 Tab9 StartNav188 #typed
+2:13:40 Tab9 FinishNav188
+2:13:40 Tab9 PageLoad
+2:13:40 Tab9 StartNav189 #typed
+2:13:40 Tab9 FinishNav189
+2:13:40 Tab9 PageLoad
+2:13:40 Tab9 StartNav190 #typed
+2:13:40 Tab9 FinishNav190
+2:13:40 Tab9 PageLoad
+2:13:46 Tab9 StartNav191 #typed
+2:13:46 Tab9 FinishNav191
+2:13:46 Tab9 PageLoad
+2:14:37 Tab9 StartNav192 #typed
+2:14:37 Tab9 FinishNav192
+2:14:37 Tab9 PageLoad
+2:14:39 Tab9 StartNav193 #typed
+2:14:39 Tab9 FinishNav193
+2:14:39 Tab9 PageLoad
+2:14:46 Tab9 StartNav194 #typed
+2:14:46 Tab9 FinishNav194
+2:14:46 Tab9 PageLoad
+2:16:42 Tab9 StartNav195 #typed
+2:16:42 Tab9 FinishNav195
+2:16:42 Tab9 PageLoad
+2:16:43 Tab9 StartNav196 #typed
+2:16:43 Tab9 FinishNav196
+2:16:43 Tab9 PageLoad
+2:17:14 Tab9 StartNav197 #typed
+2:17:14 Tab9 FinishNav197
+2:17:14 Tab9 PageLoad
+2:17:15 Tab9 StartNav198 #typed
+2:17:15 Tab9 FinishNav198
+2:17:15 Tab9 PageLoad
+2:17:16 Tab9 StartNav199 #typed
+2:17:16 Tab9 FinishNav199
+2:17:16 Tab9 PageLoad
+2:17:31 Tab9 StartNav200 #typed
+2:17:31 Tab9 FinishNav200
+2:17:31 Tab9 PageLoad
+2:17:34 Tab9 StartNav201 #typed
+2:17:34 Tab9 FinishNav201
+2:17:34 Tab9 PageLoad
+2:17:37 Tab9 StartNav202 #typed
+2:17:37 Tab9 FinishNav202
+2:17:37 Tab9 PageLoad
+2:20:24 Tab9 StartNav203 #typed
+2:20:24 Tab9 FinishNav203
+2:20:24 Tab9 PageLoad
+2:21:47 Tab9 StartNav204 #typed
+2:21:47 Tab9 FinishNav204
+2:21:47 Tab9 PageLoad
+2:21:59 Tab9 StartNav205 #typed
+2:21:59 Tab9 FinishNav205
+2:21:59 Tab9 PageLoad
+2:24:06 Tab9 StartNav206 #typed
+2:24:06 Tab9 FinishNav206
+2:24:06 Tab9 PageLoad
+2:24:18 Tab9 StartNav207 #typed
+2:24:18 Tab9 FinishNav207
+2:24:18 Tab9 PageLoad
+2:25:12 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:00:00 Startup
+0:00:00 Microsoft.DeleteProfileHelper.CleanUpEphemeralProfiles
+0:00:00 Microsoft.DeleteProfileHelper.CleanUpDeletedProfiles
+0:00:00 Microsoft.NewBrowser_Popup
+0:00:00 Microsoft.BrowserList.AddBrowser
+0:00:00 Browser1 Insert active Tab1 at 0
+0:00:00 Tab1 StartNav1 #auto_toplevel
+0:00:00 Tab1 StartNav2 #typed
+0:00:00 Tab1 FinishNav1
+0:00:00 Tab1 PageLoad
+0:00:02 Tab1 FinishNav2
+0:00:06 Tab1 PageLoad
